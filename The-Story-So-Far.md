@@ -1,4 +1,6 @@
-# High-throughput screening of 125K compounds against SARS-CoV-2 RdRp using [picogreen assay](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7833800/).
+# Discovery of nsP12 RdRp inhibitors:
+
+## High-throughput screening of 125K compounds against SARS-CoV-2 RdRp using [picogreen assay](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7833800/).
 
 ## **Picogreen-assay set-up**:
 
